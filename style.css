@@ -1,0 +1,122 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body styling */
+body {
+    background: linear-gradient(135deg, #1c1c1c, #3a3a3a);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 30px;
+    font-size:35px;
+    color: #ffcc00;
+    text-align: center;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+/* Search container */
+.search-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+    gap: 10px;
+}
+
+#movieInput {
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    width: 250px;
+    font-size: 1rem;
+    outline: none;
+}
+
+#searchBtn {
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: #ffcc00;
+    color: #1c1c1c;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#searchBtn:hover {
+    background-color: #e6b800;
+}
+
+/* Movie result container */
+#movieResult {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Individual movie card */
+#movieResult div {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 15px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#movieResult div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* Movie poster */
+#movieResult img {
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-bottom: 15px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+/* Movie info text */
+#movieResult h1 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #ffcc00;
+}
+
+#movieResult p {
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+    color: #ddd;
+}
+#movieResult img:hover {
+    transform: scale(1.05); /* slight zoom */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6); /* subtle shadow */
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    #movieResult div {
+        width: 90%;
+    }
+
+    #movieInput {
+        width: 60%;
+    }
+}
